@@ -1,0 +1,28 @@
+{
+  "name": "nextjs-realestate-jobs-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "不動産・求人情報サイトの機能再現デモ（ダミーデータ）",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "shots": "node scripts/screenshots.mjs"
+  },
+  "dependencies": {
+    "next": "^16.4.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "playwright": "^1.65.2",
+    "typescript": "^7.0.2",
+    "vitest": "^4.1.12"
+  }
+}

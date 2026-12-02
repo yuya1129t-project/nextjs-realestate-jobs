@@ -1,0 +1,808 @@
+[
+  {
+    "id": "j001",
+    "title": "製造スタッフ（部品の組立・検査）",
+    "company": "株式会社サンプル精工",
+    "category": "製造",
+    "employmentType": "パート・アルバイト",
+    "city": "ほしぞら市",
+    "area": "いずみ野",
+    "address": "ほしぞら市いずみ野2丁目",
+    "station": "ほしぞら南駅",
+    "salaryType": "時給",
+    "salaryMin": 1210,
+    "salaryMax": 1370,
+    "remote": false,
+    "tags": [
+      "未経験歓迎"
+    ],
+    "workingHours": "9:00〜15:00（シフト制）",
+    "holidays": "シフト制（週3日〜）",
+    "image": "/images/jobs/j-03.jpg",
+    "description": "株式会社サンプル精工で「製造スタッフ（部品の組立・検査）」を募集します。未経験の方も先輩が丁寧に教えます。勤務地はほしぞら南駅の近くです。（架空の求人です）",
+    "requirements": [
+      "学歴・経験不問",
+      "チームで協力して働ける方"
+    ],
+    "benefits": [
+      "社会保険（条件を満たす方）",
+      "制服貸与"
+    ],
+    "publishedAt": "2026-11-29"
+  },
+  {
+    "id": "j002",
+    "title": "配送ドライバー（ルート配送）",
+    "company": "サンプル運輸株式会社",
+    "category": "物流",
+    "employmentType": "契約社員",
+    "city": "ほしぞら市",
+    "area": "ひばり丘",
+    "address": "ほしぞら市ひばり丘4丁目",
+    "station": "ほしぞら北駅",
+    "salaryType": "月給",
+    "salaryMin": 255000,
+    "salaryMax": 325000,
+    "remote": false,
+    "tags": [
+      "土日休み",
+      "社会保険完備"
+    ],
+    "workingHours": "9:00〜18:00（休憩60分）",
+    "holidays": "土日祝",
+    "image": "/images/jobs/j-02.jpg",
+    "description": "サンプル運輸株式会社で「配送ドライバー（ルート配送）」を募集します。これまでの経験を生かして活躍できます。勤務地はほしぞら北駅の近くです。（架空の求人です）",
+    "requirements": [
+      "同職種の経験1年以上",
+      "普通自動車免許（AT限定可）"
+    ],
+    "benefits": [
+      "各種社会保険完備",
+      "制服貸与"
+    ],
+    "publishedAt": "2026-11-27"
+  },
+  {
+    "id": "j003",
+    "title": "法人営業（既存顧客中心）",
+    "company": "株式会社デモ商事",
+    "category": "営業",
+    "employmentType": "正社員",
+    "city": "ほしぞら市",
+    "area": "みなと町",
+    "address": "ほしぞら市みなと町4丁目",
+    "station": "ほしぞら港駅",
+    "salaryType": "月給",
+    "salaryMin": 290000,
+    "salaryMax": 315000,
+    "remote": true,
+    "tags": [
+      "リモート可",
+      "土日休み",
+      "未経験歓迎",
+      "残業少なめ",
+      "交通費支給",
+      "車通勤OK",
+      "社会保険完備"
+    ],
+    "workingHours": "9:00〜18:00（休憩60分）",
+    "holidays": "土日祝",
+    "image": "/images/jobs/j-04.jpg",
+    "description": "株式会社デモ商事で「法人営業（既存顧客中心）」を募集します。未経験の方も先輩が丁寧に教えます。リモートでの勤務もできます。（架空の求人です）",
+    "requirements": [
+      "学歴・経験不問",
+      "基本的なPC操作ができる方"
+    ],
+    "benefits": [
+      "交通費支給（上限あり）",
+      "各種社会保険完備"
+    ],
+    "publishedAt": "2026-11-25"
+  },
+  {
+    "id": "j004",
+    "title": "介護スタッフ（デイサービス）",
+    "company": "サンプルケア株式会社",
+    "category": "介護・福祉",
+    "employmentType": "正社員",
+    "city": "ほしぞら市",
+    "area": "さくら台",
+    "address": "ほしぞら市さくら台4丁目",
+    "station": "ほしぞら西駅",
+    "salaryType": "月給",
+    "salaryMin": 210000,
+    "salaryMax": 230000,
+    "remote": false,
+    "tags": [
+      "土日休み",
+      "未経験歓迎",
+      "交通費支給",
+      "車通勤OK",
+      "社会保険完備"
+    ],
+    "workingHours": "9:00〜18:00（休憩60分）",
+    "holidays": "土日祝・夏季・年末年始",
+    "image": "/images/jobs/j-08.jpg",
+    "description": "サンプルケア株式会社で「介護スタッフ（デイサービス）」を募集します。未経験の方も先輩が丁寧に教えます。勤務地はほしぞら西駅の近くです。（架空の求人です）",
+    "requirements": [
+      "学歴・経験不問",
+      "チームで協力して働ける方"
+    ],
+    "benefits": [
+      "交通費支給（上限あり）",
+      "各種社会保険完備",
+      "制服貸与"
+    ],
+    "publishedAt": "2026-11-23"
+  },
+  {
+    "id": "j005",
+    "title": "Webエンジニア（Next.js / TypeScript）",
+    "company": "株式会社サンプルシステムズ",
+    "category": "IT・エンジニア",
+    "employmentType": "業務委託",
+    "city": "ほしぞら市",
+    "area": "あおば町",
+    "address": "ほしぞら市あおば町5丁目",
+    "station": "ほしぞら東駅",
+    "salaryType": "月額",
+    "salaryMin": 460000,
+    "salaryMax": 590000,
+    "remote": true,
+    "tags": [
+      "リモート可"
+    ],
+    "workingHours": "稼働時間は相談（目安：週30時間）",
+    "holidays": "稼働日は相談（土日は原則休み）",
+    "image": "/images/jobs/j-01.jpg",
+    "description": "株式会社サンプルシステムズで「Webエンジニア（Next.js / TypeScript）」を業務委託で募集します。これまでの経験を生かして活躍できます。リモートでの勤務もできます。（架空の求人です）",
+    "requirements": [
+      "同職種の実務経験2年以上",
+      "基本的なPC操作ができる方"
+    ],
+    "benefits": [
+      "報酬は月末締め・翌月末払い",
+      "リモート中心で稼働できます"
+    ],
+    "publishedAt": "2026-11-21"
+  },
+  {
+    "id": "j006",
+    "title": "店舗スタッフ（食品販売）",
+    "company": "デモフーズ株式会社",
+    "category": "販売・接客",
+    "employmentType": "パート・アルバイト",
+    "city": "ほしぞら市",
+    "area": "中央",
+    "address": "ほしぞら市中央5丁目",
+    "station": "ほしぞら中央駅",
+    "salaryType": "時給",
+    "salaryMin": 1300,
+    "salaryMax": 1360,
+    "remote": false,
+    "tags": [
+      "週3日からOK"
+    ],
+    "workingHours": "9:00〜15:00（シフト制）",
+    "holidays": "シフト制（週3日〜）",
+    "image": "/images/jobs/j-06.jpg",
+    "description": "デモフーズ株式会社で「店舗スタッフ（食品販売）」を募集します。これまでの経験を生かして活躍できます。勤務地はほしぞら中央駅の近くです。（架空の求人です）",
+    "requirements": [
+      "同職種の経験1年以上",
+      "チームで協力して働ける方"
+    ],
+    "benefits": [
+      "社会保険（条件を満たす方）",
+      "制服貸与"
+    ],
+    "publishedAt": "2026-11-19"
+  },
+  {
+    "id": "j007",
+    "title": "一般事務（経理補助）",
+    "company": "株式会社デモ会計サービス",
+    "category": "事務",
+    "employmentType": "業務委託",
+    "city": "ほしぞら市",
+    "area": "いずみ野",
+    "address": "ほしぞら市いずみ野3丁目",
+    "station": "ほしぞら南駅",
+    "salaryType": "月額",
+    "salaryMin": 210000,
+    "salaryMax": 260000,
+    "remote": false,
+    "tags": [],
+    "workingHours": "稼働時間は相談（目安：週30時間）",
+    "holidays": "稼働日は相談（土日は原則休み）",
+    "image": "/images/jobs/j-05.jpg",
+    "description": "株式会社デモ会計サービスで「一般事務（経理補助）」を業務委託で募集します。これまでの経験を生かして活躍できます。勤務地はほしぞら南駅の近くです。（架空の求人です）",
+    "requirements": [
+      "同職種の実務経験2年以上",
+      "基本的なPC操作ができる方"
+    ],
+    "benefits": [
+      "報酬は月末締め・翌月末払い",
+      "稼働時間は相談できます"
+    ],
+    "publishedAt": "2026-11-17"
+  },
+  {
+    "id": "j008",
+    "title": "施工管理（住宅リフォーム）",
+    "company": "サンプル建設株式会社",
+    "category": "建築・施工管理",
+    "employmentType": "正社員",
+    "city": "ほしぞら市",
+    "area": "ひばり丘",
+    "address": "ほしぞら市ひばり丘1丁目",
+    "station": "ほしぞら北駅",
+    "salaryType": "月給",
+    "salaryMin": 275000,
+    "salaryMax": 335000,
+    "remote": false,
+    "tags": [
+      "未経験歓迎",
+      "車通勤OK",
+      "社会保険完備"
+    ],
+    "workingHours": "9:00〜18:00（休憩60分）",
+    "holidays": "シフト制（月8日以上）",
+    "image": "/images/jobs/j-07.jpg",
+    "description": "サンプル建設株式会社で「施工管理（住宅リフォーム）」を募集します。未経験の方も先輩が丁寧に教えます。勤務地はほしぞら北駅の近くです。（架空の求人です）",
+    "requirements": [
+      "学歴・経験不問",
+      "チームで協力して働ける方"
+    ],
+    "benefits": [
+      "各種社会保険完備",
+      "制服貸与"
+    ],
+    "publishedAt": "2026-11-15"
+  },
+  {
+    "id": "j009",
+    "title": "品質管理スタッフ",
+    "company": "株式会社サンプル精工",
+    "category": "製造",
+    "employmentType": "パート・アルバイト",
+    "city": "ほしぞら市",
+    "area": "みなと町",
+    "address": "ほしぞら市みなと町3丁目",
+    "station": "ほしぞら港駅",
+    "salaryType": "時給",
+    "salaryMin": 1210,
+    "salaryMax": 1300,
+    "remote": false,
+    "tags": [
+      "未経験歓迎",
+      "交通費支給",
+      "資格取得支援"
+    ],
+    "workingHours": "9:00〜15:00（シフト制）",
+    "holidays": "シフト制（週3日〜）",
+    "image": "/images/jobs/j-03.jpg",
+    "description": "株式会社サンプル精工で「品質管理スタッフ」を募集します。未経験の方も先輩が丁寧に教えます。勤務地はほしぞら港駅の近くです。（架空の求人です）",
+    "requirements": [
+      "学歴・経験不問",
+      "チームで協力して働ける方"
+    ],
+    "benefits": [
+      "交通費支給（上限あり）",
+      "社会保険（条件を満たす方）",
+      "資格取得支援制度",
+      "制服貸与"
+    ],
+    "publishedAt": "2026-11-13"
+  },
+  {
+    "id": "j010",
+    "title": "倉庫内ピッキング・梱包",
+    "company": "サンプル運輸株式会社",
+    "category": "物流",
+    "employmentType": "契約社員",
+    "city": "ほしぞら市",
+    "area": "さくら台",
+    "address": "ほしぞら市さくら台4丁目",
+    "station": "ほしぞら西駅",
+    "salaryType": "月給",
+    "salaryMin": 250000,
+    "salaryMax": 300000,
+    "remote": false,
+    "tags": [
+      "土日休み",
+      "交通費支給",
+      "社会保険完備"
+    ],
+    "workingHours": "9:00〜18:00（休憩60分）",
+    "holidays": "土日祝",
+    "image": "/images/jobs/j-02.jpg",
+    "description": "サンプル運輸株式会社で「倉庫内ピッキング・梱包」を募集します。これまでの経験を生かして活躍できます。勤務地はほしぞら西駅の近くです。（架空の求人です）",
+    "requirements": [
+      "同職種の経験1年以上",
+      "普通自動車免許（AT限定可）"
+    ],
+    "benefits": [
+      "交通費支給（上限あり）",
+      "各種社会保険完備",
+      "制服貸与"
+    ],
+    "publishedAt": "2026-11-11"
+  },
+  {
+    "id": "j011",
+    "title": "営業アシスタント",
+    "company": "株式会社デモ商事",
+    "category": "営業",
+    "employmentType": "正社員",
+    "city": "ほしぞら市",
+    "area": "あおば町",
+    "address": "ほしぞら市あおば町4丁目",
+    "station": "ほしぞら東駅",
+    "salaryType": "月給",
+    "salaryMin": 285000,
+    "salaryMax": 335000,
+    "remote": false,
+    "tags": [
+      "未経験歓迎",
+      "残業少なめ",
+      "交通費支給",
+      "車通勤OK",
+      "社会保険完備"
+    ],
+    "workingHours": "9:00〜18:00（休憩60分）",
+    "holidays": "シフト制（月8日以上）",
+    "image": "/images/jobs/j-04.jpg",
+    "description": "株式会社デモ商事で「営業アシスタント」を募集します。未経験の方も先輩が丁寧に教えます。勤務地はほしぞら東駅の近くです。（架空の求人です）",
+    "requirements": [
+      "学歴・経験不問",
+      "基本的なPC操作ができる方"
+    ],
+    "benefits": [
+      "交通費支給（上限あり）",
+      "各種社会保険完備"
+    ],
+    "publishedAt": "2026-11-09"
+  },
+  {
+    "id": "j012",
+    "title": "生活相談員",
+    "company": "サンプルケア株式会社",
+    "category": "介護・福祉",
+    "employmentType": "正社員",
+    "city": "ほしぞら市",
+    "area": "中央",
+    "address": "ほしぞら市中央5丁目",
+    "station": "ほしぞら中央駅",
+    "salaryType": "月給",
+    "salaryMin": 250000,
+    "salaryMax": 275000,
+    "remote": false,
+    "tags": [
+      "土日休み",
+      "残業少なめ",
+      "資格取得支援",
+      "車通勤OK",
+      "社会保険完備"
+    ],
+    "workingHours": "9:00〜18:00（休憩60分）",
+    "holidays": "土日祝",
+    "image": "/images/jobs/j-08.jpg",
+    "description": "サンプルケア株式会社で「生活相談員」を募集します。これまでの経験を生かして活躍できます。勤務地はほしぞら中央駅の近くです。（架空の求人です）",
+    "requirements": [
+      "同職種の経験1年以上",
+      "チームで協力して働ける方"
+    ],
+    "benefits": [
+      "各種社会保険完備",
+      "資格取得支援制度",
+      "制服貸与"
+    ],
+    "publishedAt": "2026-11-07"
+  },
+  {
+    "id": "j013",
+    "title": "社内SE・ヘルプデスク",
+    "company": "株式会社サンプルシステムズ",
+    "category": "IT・エンジニア",
+    "employmentType": "業務委託",
+    "city": "ほしぞら市",
+    "area": "いずみ野",
+    "address": "ほしぞら市いずみ野3丁目",
+    "station": "ほしぞら南駅",
+    "salaryType": "月額",
+    "salaryMin": 520000,
+    "salaryMax": 660000,
+    "remote": true,
+    "tags": [
+      "リモート可"
+    ],
+    "workingHours": "稼働時間は相談（目安：週30時間）",
+    "holidays": "稼働日は相談（土日は原則休み）",
+    "image": "/images/jobs/j-01.jpg",
+    "description": "株式会社サンプルシステムズで「社内SE・ヘルプデスク」を業務委託で募集します。これまでの経験を生かして活躍できます。リモートでの勤務もできます。（架空の求人です）",
+    "requirements": [
+      "同職種の実務経験2年以上",
+      "基本的なPC操作ができる方"
+    ],
+    "benefits": [
+      "報酬は月末締め・翌月末払い",
+      "リモート中心で稼働できます"
+    ],
+    "publishedAt": "2026-11-05"
+  },
+  {
+    "id": "j014",
+    "title": "店長候補",
+    "company": "デモフーズ株式会社",
+    "category": "販売・接客",
+    "employmentType": "正社員",
+    "city": "ほしぞら市",
+    "area": "ひばり丘",
+    "address": "ほしぞら市ひばり丘2丁目",
+    "station": "ほしぞら北駅",
+    "salaryType": "月給",
+    "salaryMin": 220000,
+    "salaryMax": 270000,
+    "remote": false,
+    "tags": [
+      "土日休み",
+      "交通費支給",
+      "社会保険完備"
+    ],
+    "workingHours": "9:00〜18:00（休憩60分）",
+    "holidays": "土日祝",
+    "image": "/images/jobs/j-06.jpg",
+    "description": "デモフーズ株式会社で「店長候補」を募集します。これまでの経験を生かして活躍できます。勤務地はほしぞら北駅の近くです。（架空の求人です）",
+    "requirements": [
+      "同職種の経験1年以上",
+      "チームで協力して働ける方"
+    ],
+    "benefits": [
+      "交通費支給（上限あり）",
+      "各種社会保険完備",
+      "制服貸与"
+    ],
+    "publishedAt": "2026-11-03"
+  },
+  {
+    "id": "j015",
+    "title": "受付・事務スタッフ",
+    "company": "株式会社デモ会計サービス",
+    "category": "事務",
+    "employmentType": "正社員",
+    "city": "ほしぞら市",
+    "area": "みなと町",
+    "address": "ほしぞら市みなと町2丁目",
+    "station": "ほしぞら港駅",
+    "salaryType": "月給",
+    "salaryMin": 190000,
+    "salaryMax": 235000,
+    "remote": false,
+    "tags": [
+      "残業少なめ",
+      "資格取得支援",
+      "社会保険完備"
+    ],
+    "workingHours": "9:00〜18:00（休憩60分）",
+    "holidays": "シフト制（月8日以上）",
+    "image": "/images/jobs/j-05.jpg",
+    "description": "株式会社デモ会計サービスで「受付・事務スタッフ」を募集します。これまでの経験を生かして活躍できます。勤務地はほしぞら港駅の近くです。（架空の求人です）",
+    "requirements": [
+      "同職種の経験1年以上",
+      "基本的なPC操作ができる方"
+    ],
+    "benefits": [
+      "各種社会保険完備",
+      "資格取得支援制度"
+    ],
+    "publishedAt": "2026-11-01"
+  },
+  {
+    "id": "j016",
+    "title": "CADオペレーター",
+    "company": "サンプル建設株式会社",
+    "category": "建築・施工管理",
+    "employmentType": "契約社員",
+    "city": "ほしぞら市",
+    "area": "さくら台",
+    "address": "ほしぞら市さくら台2丁目",
+    "station": "ほしぞら西駅",
+    "salaryType": "月給",
+    "salaryMin": 305000,
+    "salaryMax": 380000,
+    "remote": false,
+    "tags": [
+      "土日休み",
+      "未経験歓迎",
+      "残業少なめ",
+      "社会保険完備"
+    ],
+    "workingHours": "9:00〜18:00（休憩60分）",
+    "holidays": "土日祝・夏季・年末年始",
+    "image": "/images/jobs/j-07.jpg",
+    "description": "サンプル建設株式会社で「CADオペレーター」を募集します。未経験の方も先輩が丁寧に教えます。勤務地はほしぞら西駅の近くです。（架空の求人です）",
+    "requirements": [
+      "学歴・経験不問",
+      "チームで協力して働ける方"
+    ],
+    "benefits": [
+      "各種社会保険完備",
+      "制服貸与"
+    ],
+    "publishedAt": "2026-10-30"
+  },
+  {
+    "id": "j017",
+    "title": "機械オペレーター",
+    "company": "株式会社サンプル精工",
+    "category": "製造",
+    "employmentType": "パート・アルバイト",
+    "city": "ほしぞら市",
+    "area": "あおば町",
+    "address": "ほしぞら市あおば町3丁目",
+    "station": "ほしぞら東駅",
+    "salaryType": "時給",
+    "salaryMin": 1230,
+    "salaryMax": 1370,
+    "remote": false,
+    "tags": [
+      "未経験歓迎",
+      "残業少なめ",
+      "資格取得支援",
+      "車通勤OK"
+    ],
+    "workingHours": "9:00〜15:00（シフト制）",
+    "holidays": "シフト制（週3日〜）",
+    "image": "/images/jobs/j-03.jpg",
+    "description": "株式会社サンプル精工で「機械オペレーター」を募集します。未経験の方も先輩が丁寧に教えます。勤務地はほしぞら東駅の近くです。（架空の求人です）",
+    "requirements": [
+      "学歴・経験不問",
+      "チームで協力して働ける方"
+    ],
+    "benefits": [
+      "社会保険（条件を満たす方）",
+      "資格取得支援制度",
+      "制服貸与"
+    ],
+    "publishedAt": "2026-10-28"
+  },
+  {
+    "id": "j018",
+    "title": "配車・運行管理スタッフ",
+    "company": "サンプル運輸株式会社",
+    "category": "物流",
+    "employmentType": "正社員",
+    "city": "ほしぞら市",
+    "area": "中央",
+    "address": "ほしぞら市中央4丁目",
+    "station": "ほしぞら中央駅",
+    "salaryType": "月給",
+    "salaryMin": 220000,
+    "salaryMax": 290000,
+    "remote": false,
+    "tags": [
+      "未経験歓迎",
+      "交通費支給",
+      "資格取得支援",
+      "車通勤OK",
+      "社会保険完備"
+    ],
+    "workingHours": "9:00〜18:00（休憩60分）",
+    "holidays": "シフト制（月8日以上）",
+    "image": "/images/jobs/j-02.jpg",
+    "description": "サンプル運輸株式会社で「配車・運行管理スタッフ」を募集します。未経験の方も先輩が丁寧に教えます。勤務地はほしぞら中央駅の近くです。（架空の求人です）",
+    "requirements": [
+      "学歴・経験不問",
+      "普通自動車免許（AT限定可）"
+    ],
+    "benefits": [
+      "交通費支給（上限あり）",
+      "各種社会保険完備",
+      "資格取得支援制度",
+      "制服貸与"
+    ],
+    "publishedAt": "2026-10-26"
+  },
+  {
+    "id": "j019",
+    "title": "インサイドセールス",
+    "company": "株式会社デモ商事",
+    "category": "営業",
+    "employmentType": "正社員",
+    "city": "ほしぞら市",
+    "area": "いずみ野",
+    "address": "ほしぞら市いずみ野4丁目",
+    "station": "ほしぞら南駅",
+    "salaryType": "月給",
+    "salaryMin": 220000,
+    "salaryMax": 285000,
+    "remote": false,
+    "tags": [
+      "土日休み",
+      "残業少なめ",
+      "車通勤OK",
+      "社会保険完備"
+    ],
+    "workingHours": "9:00〜18:00（休憩60分）",
+    "holidays": "土日祝・夏季・年末年始",
+    "image": "/images/jobs/j-04.jpg",
+    "description": "株式会社デモ商事で「インサイドセールス」を募集します。これまでの経験を生かして活躍できます。勤務地はほしぞら南駅の近くです。（架空の求人です）",
+    "requirements": [
+      "同職種の経験1年以上",
+      "基本的なPC操作ができる方"
+    ],
+    "benefits": [
+      "各種社会保険完備"
+    ],
+    "publishedAt": "2026-10-24"
+  },
+  {
+    "id": "j020",
+    "title": "訪問介護スタッフ",
+    "company": "サンプルケア株式会社",
+    "category": "介護・福祉",
+    "employmentType": "正社員",
+    "city": "ほしぞら市",
+    "area": "ひばり丘",
+    "address": "ほしぞら市ひばり丘1丁目",
+    "station": "ほしぞら北駅",
+    "salaryType": "月給",
+    "salaryMin": 220000,
+    "salaryMax": 290000,
+    "remote": false,
+    "tags": [
+      "土日休み",
+      "未経験歓迎",
+      "交通費支給",
+      "車通勤OK",
+      "社会保険完備"
+    ],
+    "workingHours": "9:00〜18:00（休憩60分）",
+    "holidays": "土日祝・夏季・年末年始",
+    "image": "/images/jobs/j-08.jpg",
+    "description": "サンプルケア株式会社で「訪問介護スタッフ」を募集します。未経験の方も先輩が丁寧に教えます。勤務地はほしぞら北駅の近くです。（架空の求人です）",
+    "requirements": [
+      "学歴・経験不問",
+      "チームで協力して働ける方"
+    ],
+    "benefits": [
+      "交通費支給（上限あり）",
+      "各種社会保険完備",
+      "制服貸与"
+    ],
+    "publishedAt": "2026-10-22"
+  },
+  {
+    "id": "j021",
+    "title": "QAエンジニア",
+    "company": "株式会社サンプルシステムズ",
+    "category": "IT・エンジニア",
+    "employmentType": "正社員",
+    "city": "ほしぞら市",
+    "area": "みなと町",
+    "address": "ほしぞら市みなと町1丁目",
+    "station": "ほしぞら港駅",
+    "salaryType": "月給",
+    "salaryMin": 335000,
+    "salaryMax": 410000,
+    "remote": true,
+    "tags": [
+      "リモート可",
+      "土日休み",
+      "未経験歓迎",
+      "社会保険完備"
+    ],
+    "workingHours": "9:00〜18:00（休憩60分）",
+    "holidays": "土日祝・夏季・年末年始",
+    "image": "/images/jobs/j-01.jpg",
+    "description": "株式会社サンプルシステムズで「QAエンジニア」を募集します。未経験の方も先輩が丁寧に教えます。リモートでの勤務もできます。（架空の求人です）",
+    "requirements": [
+      "学歴・経験不問",
+      "基本的なPC操作ができる方"
+    ],
+    "benefits": [
+      "各種社会保険完備"
+    ],
+    "publishedAt": "2026-10-20"
+  },
+  {
+    "id": "j022",
+    "title": "キッチンスタッフ",
+    "company": "デモフーズ株式会社",
+    "category": "販売・接客",
+    "employmentType": "パート・アルバイト",
+    "city": "ほしぞら市",
+    "area": "さくら台",
+    "address": "ほしぞら市さくら台5丁目",
+    "station": "ほしぞら西駅",
+    "salaryType": "時給",
+    "salaryMin": 1340,
+    "salaryMax": 1490,
+    "remote": false,
+    "tags": [
+      "未経験歓迎",
+      "車通勤OK",
+      "週3日からOK"
+    ],
+    "workingHours": "9:00〜15:00（シフト制）",
+    "holidays": "シフト制（週3日〜）",
+    "image": "/images/jobs/j-06.jpg",
+    "description": "デモフーズ株式会社で「キッチンスタッフ」を募集します。未経験の方も先輩が丁寧に教えます。勤務地はほしぞら西駅の近くです。（架空の求人です）",
+    "requirements": [
+      "学歴・経験不問",
+      "チームで協力して働ける方"
+    ],
+    "benefits": [
+      "社会保険（条件を満たす方）",
+      "制服貸与"
+    ],
+    "publishedAt": "2026-10-18"
+  },
+  {
+    "id": "j023",
+    "title": "データ入力スタッフ",
+    "company": "株式会社デモ会計サービス",
+    "category": "事務",
+    "employmentType": "契約社員",
+    "city": "ほしぞら市",
+    "area": "あおば町",
+    "address": "ほしぞら市あおば町3丁目",
+    "station": "ほしぞら東駅",
+    "salaryType": "月給",
+    "salaryMin": 185000,
+    "salaryMax": 210000,
+    "remote": false,
+    "tags": [
+      "土日休み",
+      "未経験歓迎",
+      "社会保険完備"
+    ],
+    "workingHours": "9:00〜18:00（休憩60分）",
+    "holidays": "土日祝",
+    "image": "/images/jobs/j-05.jpg",
+    "description": "株式会社デモ会計サービスで「データ入力スタッフ」を募集します。未経験の方も先輩が丁寧に教えます。勤務地はほしぞら東駅の近くです。（架空の求人です）",
+    "requirements": [
+      "学歴・経験不問",
+      "基本的なPC操作ができる方"
+    ],
+    "benefits": [
+      "各種社会保険完備"
+    ],
+    "publishedAt": "2026-10-16"
+  },
+  {
+    "id": "j024",
+    "title": "現場作業スタッフ",
+    "company": "サンプル建設株式会社",
+    "category": "建築・施工管理",
+    "employmentType": "契約社員",
+    "city": "ほしぞら市",
+    "area": "中央",
+    "address": "ほしぞら市中央1丁目",
+    "station": "ほしぞら中央駅",
+    "salaryType": "月給",
+    "salaryMin": 280000,
+    "salaryMax": 300000,
+    "remote": false,
+    "tags": [
+      "土日休み",
+      "残業少なめ",
+      "交通費支給",
+      "社会保険完備"
+    ],
+    "workingHours": "9:00〜18:00（休憩60分）",
+    "holidays": "土日祝",
+    "image": "/images/jobs/j-07.jpg",
+    "description": "サンプル建設株式会社で「現場作業スタッフ」を募集します。これまでの経験を生かして活躍できます。勤務地はほしぞら中央駅の近くです。（架空の求人です）",
+    "requirements": [
+      "同職種の経験1年以上",
+      "チームで協力して働ける方"
+    ],
+    "benefits": [
+      "交通費支給（上限あり）",
+      "各種社会保険完備",
+      "制服貸与"
+    ],
+    "publishedAt": "2026-10-14"
+  }
+]
